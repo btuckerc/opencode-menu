@@ -1,0 +1,13 @@
+# Build artifacts
+build/
+
+# macOS system files
+.DS_Store
+
+# Xcode
+*.xcodeproj
+*.xcworkspace
+DerivedData/
+
+# Compiled app bundles (outside build/)
+*.app
