@@ -14,6 +14,14 @@ A lightweight macOS menu bar app that keeps your [OpenCode](https://opencode.ai)
 
 Requires macOS 13+ and Xcode Command Line Tools (`xcode-select --install`).
 
+## Can I run OpenCode only when I need it?
+
+Yes. In **Edit Config**, set `autoStart` to `false` and relaunch OpenCode
+Monitor. Start the server from the menu when you need it. Keep
+`idleTimeoutMinutes` at `20` to stop it after 20 minutes without activity,
+or set it to `0` for manual shutdown. These [settings](#config) control
+the server separately from the menu bar app starting at login.
+
 ## Install
 
 ```bash
